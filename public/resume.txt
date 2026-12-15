@@ -1,0 +1,55 @@
+JAMELLA ROSE G. MORAL
+Information Technology Student | Aspiring Web Developer
+======================================================
+
+CONTACT INFORMATION
+
+Email: ellamoral123@gmail.com
+GitHub: https://github.com/chizycya
+Location: Philippines
+
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+An Information Technology student at Caraga State
+University with an interest in web development,
+programming, and technology. Passionate about
+continuous learning, developing technical skills,
+and creating useful digital solutions.
+
+EDUCATION
+------------------------------------------------------
+Bachelor of Science in Information Technology
+Caraga State University
+Currently pursuing
+
+TECHNICAL SKILLS
+------------------------------------------------------
+- HTML
+- CSS
+- JavaScript
+- React
+- Responsive Web Design
+- Git and GitHub
+- Vite
+
+CERTIFICATIONS
+------------------------------------------------------
+- HTML Certificate - SoloLearn
+- CSS Certificate - SoloLearn
+- JavaScript Certificate - SoloLearn
+
+PROJECTS
+------------------------------------------------------
+Personal Portfolio Website
+
+A responsive personal portfolio website developed
+using React, Vite, and CSS. Features include light
+and dark modes, responsive navigation, a skills
+section, certifications, and a contact form.
+
+CAREER OBJECTIVE
+------------------------------------------------------
+To further develop my knowledge and practical skills
+in information technology and web development while
+gaining valuable experience through hands-on projects
+and continuous learning.
